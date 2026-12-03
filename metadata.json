@@ -1,0 +1,6 @@
+{
+  "name": "Aula Léxico — Испанская лексика",
+  "description": "Интерактивный тренажёр для запоминания испанской лексики по теме «Sistema de salud en España»: вставка пробелов, пропуски, составление предложений, пары, сортировка и вопросы по тексту.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
